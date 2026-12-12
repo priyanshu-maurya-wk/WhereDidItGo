@@ -65,3 +65,10 @@ upload file history or use analytics services.
 Windows retains a limited amount of file history.
 Cross-drive detection is approximate and read-only.
 Always review proposed changes before confirming recovery.
+
+## License
+
+WhereDidItGo is released under the [MIT License](LICENSE).
+
+Microsoft runtime licenses are included in the
+Windows distribution.
