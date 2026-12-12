@@ -14,7 +14,7 @@ you downloaded the application.
  ·
 [Request a Feature](https://github.com/priyanshu-maurya-wk/WhereDidItGo/issues)
 
-![WhereDidItGo](screenshots/DARK.png)
+![WhereDidItGo](screenshot/DARK.png)
 
 ## Features
 
@@ -40,11 +40,11 @@ you downloaded the application.
 
 ### Dark mode
 
-![Dark mode](screenshots/DARK.png)
+![Dark mode](screenshot/DARK.png)
 
 ### Light mode
 
-![Light mode](screenshots/LIGHT.png)
+![Light mode](screenshot/LIGHT.png)
 
 ## System requirements
 
